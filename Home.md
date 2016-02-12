@@ -15,7 +15,7 @@ This mod provides a MOB-Engine and adds several creatures to the game. It is men
 ![](http://i.imgur.com/qMtScBq.png)Chicken are friendly and spawn only at day-time too. They drop randomly eggs and remain 5 minutes. Currently you can't tame or breed them. They drop chicken meat and feather(s) on death. Eggs can be thrown to spawn (rarely) new chicken, or cooked in furnace to gain fried eggs, which are eatable.
 
 ## Oerrki
-http://i.imgur.com/kMXubf2.png Oerrki spawns only at night on stone or dirt like blocks. They attack players and make more damage than Zombies or Ghosts. Daylight can't harm them.
+![](http://i.imgur.com/kMXubf2.png) Oerrki spawns only at night on stone or dirt like blocks. They attack players and make more damage than Zombies or Ghosts. Daylight can't harm them.
 
 # API
 [text documentation](https://github.com/BlockMen/cme/blob/master/API.txt)
