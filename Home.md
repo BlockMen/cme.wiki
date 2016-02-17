@@ -17,5 +17,29 @@ This mod provides a MOB-Engine and adds several creatures to the game. It is men
 ## Oerrki
 ![](http://i.imgur.com/kMXubf2.png) Oerrki spawns only at night on stone or dirt like blocks. They attack players and make more damage than Zombies or Ghosts. Daylight can't harm them.
 
+
 # API
-[text documentation](https://github.com/BlockMen/cme/blob/master/API.txt)
+
+**Creatures MOB-Engine** provides an powerfull API which allows easy MOB definitions which allows also very complex extensions per MOB.
+
+Following a few features listed, see [API (*.txt)](https://github.com/BlockMen/cme/blob/master/API.txt) for full documentation:
+- Knockback
+- Modes (basic included) and freely extendable
+- Combatmodes
+- Taming
+- Environmental options:
+  - Falldamage
+  - Swimming
+  - Flying
+  - Drowning
+  - Burning (Lava, Sunlight)
+  - Food nodes
+  - Stepheight/Jumping
+- Spawing options:
+  - Nodes
+  - Light
+  - Time
+  - Spawners
+  - Spawn Eggs
+
+... and much more.
